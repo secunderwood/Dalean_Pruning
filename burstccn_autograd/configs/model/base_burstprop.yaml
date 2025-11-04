@@ -1,0 +1,4 @@
+model_type: "burstprop"
+
+p_baseline: 0.5
+error_scale: 1.0

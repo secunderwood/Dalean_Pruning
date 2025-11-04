@@ -1,0 +1,18 @@
+>>> W&B using entity/project = None burstccn_withpruning
+>>> Resolved dataset.standardise_inputs = False
+Training config: {'seed': 1, 'n_epochs': 100, 'batch_size': 32, 'test_batch_size': 1000, 'log_interval': 200, 'require_gpu': True, 'save_initial_model': False, 'prune_epoch': 15, 'prune_proportion': 0.014, 'prune_W': False, 'prune_Y': True, 'prune_Q': False, 'triggers': [{'_target_': 'burstccn.triggers.ActivityTracker', 'activity_types': ['sst'], 'end_epochs': [1], 'layer_indices': [0], 'unique_run_name': 'prune@15_prop0.014'}, {'_target_': 'burstccn.triggers.PruneOnceTrigger', 'epoch': 15, 'proportion': 0.014, 'prune_W': False, 'prune_Y': True, 'prune_Q': False}]}
+Training with dataset: {'dataset_name': 'mnist', 'root': './data', 'use_validation': True, 'num_workers': 0, 'pin_memory': True, 'prefetch_factor': 'None', 'standardise_inputs': False, 'task_type': 'classification'}
+Training with model: {'loss_type': 'mse', 'hidden_activation_function': 'sigmoid', 'output_activation_function': 'sigmoid', 'use_teacher': True, 'dtype': 'float32', 'n_inputs': 784, 'n_outputs': 10, 'n_hidden_layers': 4, 'n_hidden_units': 500, 'W': {'mode': 'random_init', 'scale': 3.6, 'optimiser': {'type': 'sgd', 'lr': 0.15, 'momentum': 0.0, 'weight_decay': 5e-05}}, 'model_type': 'burstccn_dales_with_pruning', 'p_baseline': 0.5, 'error_scale': 0.5, 'model_name': 'mnist_burstccn_dales_with_pruning', 'Y': {'mode': 'random_init', 'scale': 1.5, 'optimiser': {'type': 'sgd', 'lr': 0.0001, 'momentum': 0.0, 'weight_decay': 0.0}}, 'Q': {'mode': 'sym_Y', 'scale': 1.0}, 'feedback_bottleneck_sizes': [500, 500, 500, 10]}
+cuda
+[Sanity] layer0.W_direct_weight: min=1.000e-01, max=8.038e-01
+[Sanity] layer0.W_from_PV_weight: min=1.000e-01, max=8.122e-01
+[Sanity] layer1.W_direct_weight: min=1.000e-01, max=8.688e-01
+[Sanity] layer1.W_from_PV_weight: min=1.000e-01, max=8.012e-01
+[Sanity] layer2.W_direct_weight: min=1.000e-01, max=8.272e-01
+[Sanity] layer2.W_from_PV_weight: min=1.000e-01, max=8.696e-01
+[Sanity] layer3.W_direct_weight: min=1.000e-01, max=8.036e-01
+[Sanity] layer3.W_from_PV_weight: min=1.000e-01, max=7.897e-01
+[Sanity] layer4.W_direct_weight: min=1.000e-01, max=8.949e-01
+[Sanity] layer4.W_from_PV_weight: min=1.000e-01, max=8.943e-01
+[Sanity] inputs.min=0.000e+00, inputs.max=1.000e+00
+[Trigger] Pruned at epoch 15: proportion=0.014, W=False, Y=True, Q=False

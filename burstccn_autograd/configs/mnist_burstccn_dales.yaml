@@ -1,0 +1,15 @@
+defaults:
+  - model: mnist_burstccn_dales
+  - dataset: mnist
+  - training: base
+  - _self_
+
+#training:
+#  triggers:
+#    - _target_: burstccn.triggers.ActivityTracker
+#      activity_types:
+#        - sst
+#        - vip
+#      end_epochs:
+#        - 0
+#        - 1

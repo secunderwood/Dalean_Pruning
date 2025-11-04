@@ -1,0 +1,372 @@
++ module purge
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 0
++ source /exafs1/well/costa/users/yoz757/burstccnvenv/bin/activate
+++ deactivate nondestructive
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
+++ '[' -n '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ VIRTUAL_ENV=/exafs1/well/costa/users/yoz757/burstccnvenv
+++ export VIRTUAL_ENV
+++ _OLD_VIRTUAL_PATH=/users/costa/yoz757/.local/bin:/users/costa/yoz757/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/usr/lpp/mmfs/bin
+++ PATH=/exafs1/well/costa/users/yoz757/burstccnvenv/bin:/users/costa/yoz757/.local/bin:/users/costa/yoz757/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/usr/lpp/mmfs/bin
+++ export PATH
+++ '[' -n '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(burstccnvenv) '
+++ export PS1
+++ VIRTUAL_ENV_PROMPT='(burstccnvenv) '
+++ export VIRTUAL_ENV_PROMPT
+++ hash -r
++ export OMP_NUM_THREADS=4
++ OMP_NUM_THREADS=4
++ export MKL_NUM_THREADS=4
++ MKL_NUM_THREADS=4
++ mkdir -p /exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd/logs
++ cd /exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd
++ export PRUNE_EPOCH=15
++ PRUNE_EPOCH=15
++ export PRUNE_PROP=0.1
++ PRUNE_PROP=0.1
++ export PRUNE_W=false
++ PRUNE_W=false
++ export PRUNE_Y=true
++ PRUNE_Y=true
++ export PRUNE_Q=false
++ PRUNE_Q=false
++ python train.py --config-name mnist_burstccn_dales_with_pruning training.prune_epoch=15 training.prune_proportion=0.1 training.prune_W=false training.prune_Y=true training.prune_Q=false +run_name=prop_0
+wandb: Currently logged in as: secunderwood (secunderwood-university-of-oxford). Use `wandb login --relogin` to force relogin
+wandb: wandb version 0.22.1 is available!  To upgrade, please run:
+wandb:  $ pip install wandb --upgrade
+wandb: Tracking run with wandb version 0.12.21
+wandb: Run data is saved locally in /exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd/wandb/run-20250930_133319-n2ko2u3k
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run astral-sponge-345
+wandb: ⭐️ View project at https://wandb.ai/secunderwood-university-of-oxford/burstccn_withpruning
+wandb: 🚀 View run at https://wandb.ai/secunderwood-university-of-oxford/burstccn_withpruning/runs/n2ko2u3k
+[34m[1mwandb[0m: Adding directory to artifact (./burstccn)... Done. 0.0s
+[34m[1mwandb[0m: Adding directory to artifact (./configs)... Done. 0.0s
+Epoch 0:   0% 0/10 [00:00<?, ?it/s]Val   | Epoch 0 | Loss: 0.487 | Top1 Acc: 8.400% (84/1000) | Top5 Acc: 49.300% (493/1000):   0% 0/10 [00:00<?, ?it/s]Val   | Epoch 0 | Loss: 0.487 | Top1 Acc: 8.400% (84/1000) | Top5 Acc: 49.300% (493/1000):  10% 1/10 [00:00<00:01,  4.52it/s]Val   | Epoch 0 | Loss: 0.486 | Top1 Acc: 8.750% (175/2000) | Top5 Acc: 50.500% (1010/2000):  10% 1/10 [00:00<00:01,  4.52it/s]Val   | Epoch 0 | Loss: 0.485 | Top1 Acc: 8.800% (264/3000) | Top5 Acc: 51.433% (1543/3000):  10% 1/10 [00:00<00:01,  4.52it/s]Val   | Epoch 0 | Loss: 0.485 | Top1 Acc: 8.800% (264/3000) | Top5 Acc: 51.433% (1543/3000):  30% 3/10 [00:00<00:00,  8.11it/s]Val   | Epoch 0 | Loss: 0.485 | Top1 Acc: 8.925% (357/4000) | Top5 Acc: 51.450% (2058/4000):  30% 3/10 [00:00<00:00,  8.11it/s]Val   | Epoch 0 | Loss: 0.485 | Top1 Acc: 8.925% (357/4000) | Top5 Acc: 51.450% (2058/4000):  40% 4/10 [00:00<00:00,  8.68it/s]Val   | Epoch 0 | Loss: 0.485 | Top1 Acc: 9.180% (459/5000) | Top5 Acc: 51.260% (2563/5000):  40% 4/10 [00:00<00:00,  8.68it/s]Val   | Epoch 0 | Loss: 0.486 | Top1 Acc: 9.033% (542/6000) | Top5 Acc: 50.783% (3047/6000):  40% 4/10 [00:00<00:00,  8.68it/s]Val   | Epoch 0 | Loss: 0.486 | Top1 Acc: 9.033% (542/6000) | Top5 Acc: 50.783% (3047/6000):  60% 6/10 [00:00<00:00, 10.31it/s]Val   | Epoch 0 | Loss: 0.487 | Top1 Acc: 8.843% (619/7000) | Top5 Acc: 50.171% (3512/7000):  60% 6/10 [00:00<00:00, 10.31it/s]Val   | Epoch 0 | Loss: 0.487 | Top1 Acc: 9.075% (726/8000) | Top5 Acc: 50.375% (4030/8000):  60% 6/10 [00:00<00:00, 10.31it/s]Val   | Epoch 0 | Loss: 0.487 | Top1 Acc: 9.075% (726/8000) | Top5 Acc: 50.375% (4030/8000):  80% 8/10 [00:00<00:00, 11.20it/s]Val   | Epoch 0 | Loss: 0.487 | Top1 Acc: 9.144% (823/9000) | Top5 Acc: 50.344% (4531/9000):  80% 8/10 [00:00<00:00, 11.20it/s]Val   | Epoch 0 | Loss: 0.487 | Top1 Acc: 9.060% (906/10000) | Top5 Acc: 50.310% (5031/10000):  80% 8/10 [00:01<00:00, 11.20it/s]Val   | Epoch 0 | Loss: 0.487 | Top1 Acc: 9.060% (906/10000) | Top5 Acc: 50.310% (5031/10000): 100% 10/10 [00:01<00:00, 10.75it/s]Val   | Epoch 0 | Loss: 0.487 | Top1 Acc: 9.060% (906/10000) | Top5 Acc: 50.310% (5031/10000): 100% 10/10 [00:01<00:00,  9.88it/s]
+Epoch 0:   0% 0/10 [00:00<?, ?it/s]Test  | Epoch 0 | Loss: 0.485 | Top1 Acc: 8.700% (87/1000) | Top5 Acc: 51.800% (518/1000):   0% 0/10 [00:00<?, ?it/s]Test  | Epoch 0 | Loss: 0.487 | Top1 Acc: 8.950% (179/2000) | Top5 Acc: 50.850% (1017/2000):   0% 0/10 [00:00<?, ?it/s]Test  | Epoch 0 | Loss: 0.487 | Top1 Acc: 8.950% (179/2000) | Top5 Acc: 50.850% (1017/2000):  20% 2/10 [00:00<00:00, 12.03it/s]Test  | Epoch 0 | Loss: 0.487 | Top1 Acc: 9.433% (283/3000) | Top5 Acc: 50.467% (1514/3000):  20% 2/10 [00:00<00:00, 12.03it/s]Test  | Epoch 0 | Loss: 0.487 | Top1 Acc: 9.300% (372/4000) | Top5 Acc: 50.200% (2008/4000):  20% 2/10 [00:00<00:00, 12.03it/s]Test  | Epoch 0 | Loss: 0.487 | Top1 Acc: 9.300% (372/4000) | Top5 Acc: 50.200% (2008/4000):  40% 4/10 [00:00<00:00, 12.36it/s]Test  | Epoch 0 | Loss: 0.488 | Top1 Acc: 9.120% (456/5000) | Top5 Acc: 49.840% (2492/5000):  40% 4/10 [00:00<00:00, 12.36it/s]Test  | Epoch 0 | Loss: 0.488 | Top1 Acc: 9.133% (548/6000) | Top5 Acc: 49.983% (2999/6000):  40% 4/10 [00:00<00:00, 12.36it/s]Test  | Epoch 0 | Loss: 0.488 | Top1 Acc: 9.133% (548/6000) | Top5 Acc: 49.983% (2999/6000):  60% 6/10 [00:00<00:00, 11.70it/s]Test  | Epoch 0 | Loss: 0.488 | Top1 Acc: 9.043% (633/7000) | Top5 Acc: 50.029% (3502/7000):  60% 6/10 [00:00<00:00, 11.70it/s]Test  | Epoch 0 | Loss: 0.488 | Top1 Acc: 9.037% (723/8000) | Top5 Acc: 49.950% (3996/8000):  60% 6/10 [00:00<00:00, 11.70it/s]Test  | Epoch 0 | Loss: 0.488 | Top1 Acc: 9.037% (723/8000) | Top5 Acc: 49.950% (3996/8000):  80% 8/10 [00:00<00:00, 11.87it/s]Test  | Epoch 0 | Loss: 0.487 | Top1 Acc: 8.967% (807/9000) | Top5 Acc: 49.956% (4496/9000):  80% 8/10 [00:00<00:00, 11.87it/s]Test  | Epoch 0 | Loss: 0.487 | Top1 Acc: 8.920% (892/10000) | Top5 Acc: 49.940% (4994/10000):  80% 8/10 [00:00<00:00, 11.87it/s]Test  | Epoch 0 | Loss: 0.487 | Top1 Acc: 8.920% (892/10000) | Top5 Acc: 49.940% (4994/10000): 100% 10/10 [00:00<00:00, 11.82it/s]Test  | Epoch 0 | Loss: 0.487 | Top1 Acc: 8.920% (892/10000) | Top5 Acc: 49.940% (4994/10000): 100% 10/10 [00:00<00:00, 11.88it/s]
+Epoch 1:   0% 0/1563 [00:00<?, ?it/s]Train | Epoch 1 | Loss (EMA): 0.487 | Top1 Acc: 3.125% (1/32) | Top5 Acc: 53.125% (17/32):   0% 0/1563 [00:00<?, ?it/s]Train | Epoch 1 | Loss (EMA): 0.487 | Top1 Acc: 3.125% (1/32) | Top5 Acc: 53.125% (17/32):   0% 1/1563 [00:00<03:35,  7.24it/s]Train | Epoch 1 | Loss (EMA): 0.468 | Top1 Acc: 15.625% (10/64) | Top5 Acc: 54.688% (35/64):   0% 1/1563 [00:00<03:35,  7.24it/s]Train | Epoch 1 | Loss (EMA): 0.435 | Top1 Acc: 11.458% (11/96) | Top5 Acc: 55.208% (53/96):   0% 1/1563 [00:00<03:35,  7.24it/s]Train | Epoch 1 | Loss (EMA): 0.401 | Top1 Acc: 10.156% (13/128) | Top5 Acc: 52.344% (67/128):   0% 1/1563 [00:00<03:35,  7.24it/s]Train | Epoch 1 | Loss (EMA): 0.370 | Top1 Acc: 9.375% (15/160) | Top5 Acc: 51.875% (83/160):   0% 1/1563 [00:00<03:35,  7.24it/s] Train | Epoch 1 | Loss (EMA): 0.343 | Top1 Acc: 9.375% (18/192) | Top5 Acc: 50.521% (97/192):   0% 1/1563 [00:00<03:35,  7.24it/s]Train | Epoch 1 | Loss (EMA): 0.318 | Top1 Acc: 9.375% (21/224) | Top5 Acc: 49.107% (110/224):   0% 1/1563 [00:00<03:35,  7.24it/s]Train | Epoch 1 | Loss (EMA): 0.296 | Top1 Acc: 9.766% (25/256) | Top5 Acc: 48.047% (123/256):   0% 1/1563 [00:00<03:35,  7.24it/s]Train | Epoch 1 | Loss (EMA): 0.275 | Top1 Acc: 10.069% (29/288) | Top5 Acc: 48.611% (140/288):   0% 1/1563 [00:00<03:35,  7.24it/s]Train | Epoch 1 | Loss (EMA): 0.257 | Top1 Acc: 10.938% (35/320) | Top5 Acc: 49.375% (158/320):   0% 1/1563 [00:00<03:35,  7.24it/s]Train | Epoch 1 | Loss (EMA): 0.257 | Top1 Acc: 10.938% (35/320) | Top5 Acc: 49.375% (158/320):   1% 10/1563 [00:00<00:32, 47.80it/s]Train | Epoch 1 | Loss (EMA): 0.240 | Top1 Acc: 11.648% (41/352) | Top5 Acc: 49.716% (175/352):   1% 10/1563 [00:00<00:32, 47.80it/s]Train | Epoch 1 | Loss (EMA): 0.225 | Top1 Acc: 11.719% (45/384) | Top5 Acc: 50.260% (193/384):   1% 10/1563 [00:00<00:32, 47.80it/s]Train | Epoch 1 | Loss (EMA): 0.212 | Top1 Acc: 11.298% (47/416) | Top5 Acc: 50.962% (212/416):   1% 10/1563 [00:00<00:32, 47.80it/s]Train | Epoch 1 | Loss (EMA): 0.200 | Top1 Acc: 11.830% (53/448) | Top5 Acc: 51.116% (229/448):   1% 10/1563 [00:00<00:32, 47.80it/s]Train | Epoch 1 | Loss (EMA): 0.189 | Top1 Acc: 11.458% (55/480) | Top5 Acc: 50.833% (244/480):   1% 10/1563 [00:00<00:32, 47.80it/s]Train | Epoch 1 | Loss (EMA): 0.180 | Top1 Acc: 11.133% (57/512) | Top5 Acc: 50.391% (258/512):   1% 10/1563 [00:00<00:32, 47.80it/s]Train | Epoch 1 | Loss (EMA): 0.171 | Top1 Acc: 10.846% (59/544) | Top5 Acc: 50.735% (276/544):   1% 10/1563 [00:00<00:32, 47.80it/s]Train | Epoch 1 | Loss (EMA): 0.163 | Top1 Acc: 11.458% (66/576) | Top5 Acc: 51.736% (298/576):   1% 10/1563 [00:00<00:32, 47.80it/s]Train | Epoch 1 | Loss (EMA): 0.156 | Top1 Acc: 10.855% (66/608) | Top5 Acc: 51.480% (313/608):   1% 10/1563 [00:00<00:32, 47.80it/s]Train | Epoch 1 | Loss (EMA): 0.156 | Top1 Acc: 10.855% (66/608) | Top5 Acc: 51.480% (313/608):   1% 19/1563 [00:00<00:24, 63.58it/s]Train | Epoch 1 | Loss (EMA): 0.150 | Top1 Acc: 10.781% (69/640) | Top5 Acc: 50.938% (326/640):   1% 19/1563 [00:00<00:24, 63.58it/s]Train | Epoch 1 | Loss (EMA): 0.144 | Top1 Acc: 10.714% (72/672) | Top5 Acc: 50.893% (342/672):   1% 19/1563 [00:00<00:24, 63.58it/s]Train | Epoch 1 | Loss (EMA): 0.139 | Top1 Acc: 10.795% (76/704) | Top5 Acc: 50.852% (358/704):   1% 19/1563 [00:00<00:24, 63.58it/s]Train | Epoch 1 | Loss (EMA): 0.134 | Top1 Acc: 10.598% (78/736) | Top5 Acc: 50.408% (371/736):   1% 19/1563 [00:00<00:24, 63.58it/s]Train | Epoch 1 | Loss (EMA): 0.130 | Top1 Acc: 10.286% (79/768) | Top5 Acc: 50.000% (384/768):   1% 19/1563 [00:00<00:24, 63.58it/s]Train | Epoch 1 | Loss (EMA): 0.126 | Top1 Acc: 10.125% (81/800) | Top5 Acc: 49.750% (398/800):   1% 19/1563 [00:00<00:24, 63.58it/s]Train | Epoch 1 | Loss (EMA): 0.123 | Top1 Acc: 9.976% (83/832) | Top5 Acc: 49.159% (409/832):   1% 19/1563 [00:00<00:24, 63.58it/s] Train | Epoch 1 | Loss (EMA): 0.120 | Top1 Acc: 10.185% (88/864) | Top5 Acc: 49.653% (429/864):   1% 19/1563 [00:00<00:24, 63.58it/s]Train | Epoch 1 | Loss (EMA): 0.117 | Top1 Acc: 10.379% (93/896) | Top5 Acc: 49.442% (443/896):   1% 19/1563 [00:00<00:24, 63.58it/s]Train | Epoch 1 | Loss (EMA): 0.114 | Top1 Acc: 10.022% (93/928) | Top5 Acc: 49.246% (457/928):   1% 19/1563 [00:00<00:24, 63.58it/s]Train | Epoch 1 | Loss (EMA): 0.114 | Top1 Acc: 10.022% (93/928) | Top5 Acc: 49.246% (457/928):   2% 29/1563 [00:00<00:22, 68.34it/s]Train | Epoch 1 | Loss (EMA): 0.112 | Top1 Acc: 10.104% (97/960) | Top5 Acc: 49.375% (474/960):   2% 29/1563 [00:00<00:22, 68.34it/s]Train | Epoch 1 | Loss (EMA): 0.110 | Top1 Acc: 9.879% (98/992) | Top5 Acc: 49.194% (488/992):   2% 29/1563 [00:00<00:22, 68.34it/s] Train | Epoch 1 | Loss (EMA): 0.108 | Top1 Acc: 9.961% (102/1024) | Top5 Acc: 48.926% (501/1024):   2% 29/1563 [00:00<00:22, 68.34it/s]Train | Epoch 1 | Loss (EMA): 0.106 | Top1 Acc: 10.133% (107/1056) | Top5 Acc: 48.958% (517/1056):   2% 29/1563 [00:00<00:22, 68.34it/s]Train | Epoch 1 | Loss (EMA): 0.105 | Top1 Acc: 10.018% (109/1088) | Top5 Acc: 48.989% (533/1088):   2% 29/1563 [00:00<00:22, 68.34it/s]Train | Epoch 1 | Loss (EMA): 0.104 | Top1 Acc: 10.000% (112/1120) | Top5 Acc: 48.571% (544/1120):   2% 29/1563 [00:00<00:22, 68.34it/s]Train | Epoch 1 | Loss (EMA): 0.102 | Top1 Acc: 9.896% (114/1152) | Top5 Acc: 48.872% (563/1152):   2% 29/1563 [00:00<00:22, 68.34it/s] Train | Epoch 1 | Loss (EMA): 0.101 | Top1 Acc: 9.713% (115/1184) | Top5 Acc: 48.902% (579/1184):   2% 29/1563 [00:00<00:22, 68.34it/s]Train | Epoch 1 | Loss (EMA): 0.101 | Top1 Acc: 9.713% (115/1184) | Top5 Acc: 48.902% (579/1184):   2% 37/1563 [00:00<00:24, 63.00it/s]
+wandb: Waiting for W&B process to finish... (failed 1). Press Control-C to abort syncing.
+wandb: - 0.591 MB of 0.591 MB uploaded (0.590 MB deduped)wandb: \ 0.591 MB of 0.591 MB uploaded (0.590 MB deduped)wandb: | 0.591 MB of 0.591 MB uploaded (0.590 MB deduped)wandb: / 0.591 MB of 0.609 MB uploaded (0.590 MB deduped)wandb: - 0.591 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: \ 0.591 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: | 38.491 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: / 48.772 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: - 53.304 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: \ 53.304 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: | 53.304 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: / 58.725 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: - 63.835 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: \ 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: | 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: / 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: - 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: \ 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: | 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: / 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: - 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: \ 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: | 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: / 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: - 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: \ 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: | 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: / 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: - 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: \ 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: | 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: / 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb: - 67.417 MB of 67.417 MB uploaded (0.590 MB deduped)wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                                      batch ▁
+wandb:                      batch/angle_QY/global ▁
+wandb:                     batch/angle_QY/layer_0 ▁
+wandb:                     batch/angle_QY/layer_1 ▁
+wandb:                     batch/angle_QY/layer_2 ▁
+wandb:                     batch/angle_QY/layer_3 ▁
+wandb:                      batch/angle_WY/global ▁
+wandb:                     batch/angle_WY/layer_0 ▁
+wandb:                     batch/angle_WY/layer_1 ▁
+wandb:                     batch/angle_WY/layer_2 ▁
+wandb:                     batch/angle_WY/layer_3 ▁
+wandb:                      batch/angle_bp/global ▁
+wandb:               batch/angle_bp/global_hidden ▁
+wandb:                     batch/angle_bp/layer_0 ▁
+wandb:                     batch/angle_bp/layer_1 ▁
+wandb:                     batch/angle_bp/layer_2 ▁
+wandb:                     batch/angle_bp/layer_3 ▁
+wandb:                     batch/angle_bp/layer_4 ▁
+wandb:                      batch/angle_fa/global ▁
+wandb:               batch/angle_fa/global_hidden ▁
+wandb:                     batch/angle_fa/layer_0 ▁
+wandb:                     batch/angle_fa/layer_1 ▁
+wandb:                     batch/angle_fa/layer_2 ▁
+wandb:                     batch/angle_fa/layer_3 ▁
+wandb:                     batch/angle_fa/layer_4 ▁
+wandb:              batch/apical_magnitude/global ▁
+wandb:             batch/apical_magnitude/layer_0 ▁
+wandb:             batch/apical_magnitude/layer_1 ▁
+wandb:             batch/apical_magnitude/layer_2 ▁
+wandb:             batch/apical_magnitude/layer_3 ▁
+wandb:               batch/apical_variance/global ▁
+wandb:              batch/apical_variance/layer_0 ▁
+wandb:              batch/apical_variance/layer_1 ▁
+wandb:              batch/apical_variance/layer_2 ▁
+wandb:              batch/apical_variance/layer_3 ▁
+wandb:                          batch/batch_index ▁
+wandb:   batch/burst_prob_change_magnitude/global ▁
+wandb:  batch/burst_prob_change_magnitude/layer_0 ▁
+wandb:  batch/burst_prob_change_magnitude/layer_1 ▁
+wandb:  batch/burst_prob_change_magnitude/layer_2 ▁
+wandb:  batch/burst_prob_change_magnitude/layer_3 ▁
+wandb:  batch/burst_prob_change_magnitude/layer_4 ▁
+wandb:    batch/burst_prob_change_variance/global ▁
+wandb:   batch/burst_prob_change_variance/layer_0 ▁
+wandb:   batch/burst_prob_change_variance/layer_1 ▁
+wandb:   batch/burst_prob_change_variance/layer_2 ▁
+wandb:   batch/burst_prob_change_variance/layer_3 ▁
+wandb:   batch/burst_prob_change_variance/layer_4 ▁
+wandb:   batch/burst_rate_change_magnitude/global ▁
+wandb:  batch/burst_rate_change_magnitude/layer_0 ▁
+wandb:  batch/burst_rate_change_magnitude/layer_1 ▁
+wandb:  batch/burst_rate_change_magnitude/layer_2 ▁
+wandb:  batch/burst_rate_change_magnitude/layer_3 ▁
+wandb:  batch/burst_rate_change_magnitude/layer_4 ▁
+wandb:    batch/burst_rate_change_variance/global ▁
+wandb:   batch/burst_rate_change_variance/layer_0 ▁
+wandb:   batch/burst_rate_change_variance/layer_1 ▁
+wandb:   batch/burst_rate_change_variance/layer_2 ▁
+wandb:   batch/burst_rate_change_variance/layer_3 ▁
+wandb:   batch/burst_rate_change_variance/layer_4 ▁
+wandb:                                batch/epoch ▁
+wandb:    batch/event_rate_derivative_mean/global ▁
+wandb:   batch/event_rate_derivative_mean/layer_0 ▁
+wandb:   batch/event_rate_derivative_mean/layer_1 ▁
+wandb:   batch/event_rate_derivative_mean/layer_2 ▁
+wandb:   batch/event_rate_derivative_mean/layer_3 ▁
+wandb:   batch/event_rate_derivative_mean/layer_4 ▁
+wandb:  batch/event_rate_saturation_factor/global ▁
+wandb: batch/event_rate_saturation_factor/layer_0 ▁
+wandb: batch/event_rate_saturation_factor/layer_1 ▁
+wandb: batch/event_rate_saturation_factor/layer_2 ▁
+wandb: batch/event_rate_saturation_factor/layer_3 ▁
+wandb: batch/event_rate_saturation_factor/layer_4 ▁
+wandb:           batch/event_rate_variance/global ▁
+wandb:          batch/event_rate_variance/layer_0 ▁
+wandb:          batch/event_rate_variance/layer_1 ▁
+wandb:          batch/event_rate_variance/layer_2 ▁
+wandb:          batch/event_rate_variance/layer_3 ▁
+wandb:          batch/event_rate_variance/layer_4 ▁
+wandb:                     batch/grad_norm/global ▁
+wandb:              batch/grad_norm/global_hidden ▁
+wandb:                    batch/grad_norm/layer_0 ▁
+wandb:                    batch/grad_norm/layer_1 ▁
+wandb:                    batch/grad_norm/layer_2 ▁
+wandb:                    batch/grad_norm/layer_3 ▁
+wandb:                    batch/grad_norm/layer_4 ▁
+wandb:                  batch/grad_norm_bp/global ▁
+wandb:           batch/grad_norm_bp/global_hidden ▁
+wandb:                 batch/grad_norm_bp/layer_0 ▁
+wandb:                 batch/grad_norm_bp/layer_1 ▁
+wandb:                 batch/grad_norm_bp/layer_2 ▁
+wandb:                 batch/grad_norm_bp/layer_3 ▁
+wandb:                 batch/grad_norm_bp/layer_4 ▁
+wandb:                  batch/grad_norm_fa/global ▁
+wandb:           batch/grad_norm_fa/global_hidden ▁
+wandb:                 batch/grad_norm_fa/layer_0 ▁
+wandb:                 batch/grad_norm_fa/layer_1 ▁
+wandb:                 batch/grad_norm_fa/layer_2 ▁
+wandb:                 batch/grad_norm_fa/layer_3 ▁
+wandb:                 batch/grad_norm_fa/layer_4 ▁
+wandb:            batch/grad_norm_ratio_bp/global ▁
+wandb:     batch/grad_norm_ratio_bp/global_hidden ▁
+wandb:           batch/grad_norm_ratio_bp/layer_0 ▁
+wandb:           batch/grad_norm_ratio_bp/layer_1 ▁
+wandb:           batch/grad_norm_ratio_bp/layer_2 ▁
+wandb:           batch/grad_norm_ratio_bp/layer_3 ▁
+wandb:           batch/grad_norm_ratio_bp/layer_4 ▁
+wandb:            batch/grad_norm_ratio_fa/global ▁
+wandb:     batch/grad_norm_ratio_fa/global_hidden ▁
+wandb:           batch/grad_norm_ratio_fa/layer_0 ▁
+wandb:           batch/grad_norm_ratio_fa/layer_1 ▁
+wandb:           batch/grad_norm_ratio_fa/layer_2 ▁
+wandb:           batch/grad_norm_ratio_fa/layer_3 ▁
+wandb:           batch/grad_norm_ratio_fa/layer_4 ▁
+wandb:                                      epoch ▁
+wandb:                        epoch/accuracy/test ▁
+wandb:                         epoch/accuracy/val ▁
+wandb:                            epoch/loss/test ▁
+wandb:                             epoch/loss/val ▁
+wandb:                       epoch/loss_best/test ▁
+wandb:                        epoch/loss_best/val ▁
+wandb:                 epoch/loss_best_epoch/test ▁
+wandb:                  epoch/loss_best_epoch/val ▁
+wandb:                      epoch/top1_error/test ▁
+wandb:                       epoch/top1_error/val ▁
+wandb:                 epoch/top1_error_best/test ▁
+wandb:                  epoch/top1_error_best/val ▁
+wandb:           epoch/top1_error_best_epoch/test ▁
+wandb:            epoch/top1_error_best_epoch/val ▁
+wandb:                   epoch/top5_accuracy/test ▁
+wandb:                    epoch/top5_accuracy/val ▁
+wandb:                      epoch/top5_error/test ▁
+wandb:                       epoch/top5_error/val ▁
+wandb:                 epoch/top5_error_best/test ▁
+wandb:                  epoch/top5_error_best/val ▁
+wandb:           epoch/top5_error_best_epoch/test ▁
+wandb:            epoch/top5_error_best_epoch/val ▁
+wandb: 
+wandb: Run summary:
+wandb:                                      batch 0
+wandb:                      batch/angle_QY/global 10.43303
+wandb:                     batch/angle_QY/layer_0 16.23722
+wandb:                     batch/angle_QY/layer_1 7.99668
+wandb:                     batch/angle_QY/layer_2 1.91706
+wandb:                     batch/angle_QY/layer_3 0.34988
+wandb:                      batch/angle_WY/global 90.03296
+wandb:                     batch/angle_WY/layer_0 90.04768
+wandb:                     batch/angle_WY/layer_1 89.93762
+wandb:                     batch/angle_WY/layer_2 90.13439
+wandb:                     batch/angle_WY/layer_3 89.29568
+wandb:                      batch/angle_bp/global 90.18206
+wandb:               batch/angle_bp/global_hidden 91.33089
+wandb:                     batch/angle_bp/layer_0 90.45093
+wandb:                     batch/angle_bp/layer_1 91.54944
+wandb:                     batch/angle_bp/layer_2 94.56586
+wandb:                     batch/angle_bp/layer_3 90.8749
+wandb:                     batch/angle_bp/layer_4 1e-05
+wandb:                      batch/angle_fa/global 53.58849
+wandb:               batch/angle_fa/global_hidden 53.58432
+wandb:                     batch/angle_fa/layer_0 36.70391
+wandb:                     batch/angle_fa/layer_1 27.06173
+wandb:                     batch/angle_fa/layer_2 11.08043
+wandb:                     batch/angle_fa/layer_3 0.67699
+wandb:                     batch/angle_fa/layer_4 1e-05
+wandb:              batch/apical_magnitude/global 1.82671
+wandb:             batch/apical_magnitude/layer_0 4.57047
+wandb:             batch/apical_magnitude/layer_1 2.13529
+wandb:             batch/apical_magnitude/layer_2 0.51081
+wandb:             batch/apical_magnitude/layer_3 0.09025
+wandb:               batch/apical_variance/global 10.06942
+wandb:              batch/apical_variance/layer_0 32.55184
+wandb:              batch/apical_variance/layer_1 7.30351
+wandb:              batch/apical_variance/layer_2 0.40861
+wandb:              batch/apical_variance/layer_3 0.01256
+wandb:                          batch/batch_index 0
+wandb:   batch/burst_prob_change_magnitude/global 0.25122
+wandb:  batch/burst_prob_change_magnitude/layer_0 0.42923
+wandb:  batch/burst_prob_change_magnitude/layer_1 0.34533
+wandb:  batch/burst_prob_change_magnitude/layer_2 0.18958
+wandb:  batch/burst_prob_change_magnitude/layer_3 0.04507
+wandb:  batch/burst_prob_change_magnitude/layer_4 0.03544
+wandb:    batch/burst_prob_change_variance/global 0.10318
+wandb:   batch/burst_prob_change_variance/layer_0 0.20051
+wandb:   batch/burst_prob_change_variance/layer_1 0.14931
+wandb:   batch/burst_prob_change_variance/layer_2 0.06042
+wandb:   batch/burst_prob_change_variance/layer_3 0.00424
+wandb:   batch/burst_prob_change_variance/layer_4 0.00167
+wandb:   batch/burst_rate_change_magnitude/global 0.10195
+wandb:  batch/burst_rate_change_magnitude/layer_0 0.19993
+wandb:  batch/burst_rate_change_magnitude/layer_1 0.13635
+wandb:  batch/burst_rate_change_magnitude/layer_2 0.05954
+wandb:  batch/burst_rate_change_magnitude/layer_3 0.01361
+wandb:  batch/burst_rate_change_magnitude/layer_4 0.01954
+wandb:    batch/burst_rate_change_variance/global 0.02214
+wandb:   batch/burst_rate_change_variance/layer_0 0.05235
+wandb:   batch/burst_rate_change_variance/layer_1 0.02944
+wandb:   batch/burst_rate_change_variance/layer_2 0.0068
+wandb:   batch/burst_rate_change_variance/layer_3 0.00036
+wandb:   batch/burst_rate_change_variance/layer_4 0.00024
+wandb:                                batch/epoch 1
+wandb:    batch/event_rate_derivative_mean/global 0.15651
+wandb:   batch/event_rate_derivative_mean/layer_0 0.18564
+wandb:   batch/event_rate_derivative_mean/layer_1 0.14943
+wandb:   batch/event_rate_derivative_mean/layer_2 0.14096
+wandb:   batch/event_rate_derivative_mean/layer_3 0.15044
+wandb:   batch/event_rate_derivative_mean/layer_4 0.13425
+wandb:  batch/event_rate_saturation_factor/global 0.02393
+wandb: batch/event_rate_saturation_factor/layer_0 0.001
+wandb: batch/event_rate_saturation_factor/layer_1 0.02169
+wandb: batch/event_rate_saturation_factor/layer_2 0.03925
+wandb: batch/event_rate_saturation_factor/layer_3 0.03225
+wandb: batch/event_rate_saturation_factor/layer_4 0.1
+wandb:           batch/event_rate_variance/global 0.09348
+wandb:          batch/event_rate_variance/layer_0 0.06435
+wandb:          batch/event_rate_variance/layer_1 0.10056
+wandb:          batch/event_rate_variance/layer_2 0.10903
+wandb:          batch/event_rate_variance/layer_3 0.09955
+wandb:          batch/event_rate_variance/layer_4 0.09344
+wandb:                     batch/grad_norm/global 183.20416
+wandb:              batch/grad_norm/global_hidden 183.17647
+wandb:                    batch/grad_norm/layer_0 88.30009
+wandb:                    batch/grad_norm/layer_1 137.59677
+wandb:                    batch/grad_norm/layer_2 80.34913
+wandb:                    batch/grad_norm/layer_3 19.17963
+wandb:                    batch/grad_norm/layer_4 3.18529
+wandb:                  batch/grad_norm_bp/global 4.36316
+wandb:           batch/grad_norm_bp/global_hidden 2.98179
+wandb:                 batch/grad_norm_bp/layer_0 0.28443
+wandb:                 batch/grad_norm_bp/layer_1 0.74622
+wandb:                 batch/grad_norm_bp/layer_2 1.40365
+wandb:                 batch/grad_norm_bp/layer_3 2.50661
+wandb:                 batch/grad_norm_bp/layer_4 3.18529
+wandb:                  batch/grad_norm_fa/global 1724.1886
+wandb:           batch/grad_norm_fa/global_hidden 1724.18567
+wandb:                 batch/grad_norm_fa/layer_0 1643.76477
+wandb:                 batch/grad_norm_fa/layer_1 509.14508
+wandb:                 batch/grad_norm_fa/layer_2 106.05457
+wandb:                 batch/grad_norm_fa/layer_3 19.42342
+wandb:                 batch/grad_norm_fa/layer_4 3.18529
+wandb:            batch/grad_norm_ratio_bp/global 41.98889
+wandb:     batch/grad_norm_ratio_bp/global_hidden 61.43174
+wandb:           batch/grad_norm_ratio_bp/layer_0 310.44919
+wandb:           batch/grad_norm_ratio_bp/layer_1 184.39186
+wandb:           batch/grad_norm_ratio_bp/layer_2 57.24299
+wandb:           batch/grad_norm_ratio_bp/layer_3 7.65163
+wandb:           batch/grad_norm_ratio_bp/layer_4 1.0
+wandb:            batch/grad_norm_ratio_fa/global 0.10626
+wandb:     batch/grad_norm_ratio_fa/global_hidden 0.10624
+wandb:           batch/grad_norm_ratio_fa/layer_0 0.05372
+wandb:           batch/grad_norm_ratio_fa/layer_1 0.27025
+wandb:           batch/grad_norm_ratio_fa/layer_2 0.75762
+wandb:           batch/grad_norm_ratio_fa/layer_3 0.98745
+wandb:           batch/grad_norm_ratio_fa/layer_4 1.0
+wandb:                                      epoch 0
+wandb:                        epoch/accuracy/test 8.92
+wandb:                         epoch/accuracy/val 9.06
+wandb:                            epoch/loss/test 0.48737
+wandb:                             epoch/loss/val 0.48694
+wandb:                       epoch/loss_best/test 0.48737
+wandb:                        epoch/loss_best/val 0.48694
+wandb:                 epoch/loss_best_epoch/test 0
+wandb:                  epoch/loss_best_epoch/val 0
+wandb:                      epoch/top1_error/test 91.08
+wandb:                       epoch/top1_error/val 90.94
+wandb:                 epoch/top1_error_best/test 91.08
+wandb:                  epoch/top1_error_best/val 90.94
+wandb:           epoch/top1_error_best_epoch/test 0
+wandb:            epoch/top1_error_best_epoch/val 0
+wandb:                   epoch/top5_accuracy/test 49.94
+wandb:                    epoch/top5_accuracy/val 50.31
+wandb:                      epoch/top5_error/test 50.06
+wandb:                       epoch/top5_error/val 49.69
+wandb:                 epoch/top5_error_best/test 50.06
+wandb:                  epoch/top5_error_best/val 49.69
+wandb:           epoch/top5_error_best_epoch/test 0
+wandb:            epoch/top5_error_best_epoch/val 0
+wandb: 
+wandb: Synced astral-sponge-345: https://wandb.ai/secunderwood-university-of-oxford/burstccn_withpruning/runs/n2ko2u3k
+wandb: Synced 5 W&B file(s), 0 media file(s), 164 artifact file(s) and 1 other file(s)
+wandb: Find logs at: ./wandb/run-20250930_133319-n2ko2u3k/logs
+Error executing job with overrides: ['training.prune_epoch=15', 'training.prune_proportion=0.1', 'training.prune_W=false', 'training.prune_Y=true', 'training.prune_Q=false', '+run_name=prop_0']
+Traceback (most recent call last):
+  File "/exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd/train.py", line 137, in main
+    init_setup_and_train()
+  File "/exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd/train.py", line 135, in init_setup_and_train
+    setup_and_train(config)
+  File "/exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd/train.py", line 100, in setup_and_train
+    model_trainer.train_with_evaluation(config.training.n_epochs)
+  File "/exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd/burstccn/model_trainers.py", line 146, in train_with_evaluation
+    train_metrics = self.train_epoch(epoch)
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd/burstccn/model_trainers.py", line 252, in train_epoch
+    outputs, loss = self.training_strategy.forward_backward(self.model, inputs, targets,
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd/burstccn/model_trainers.py", line 415, in forward_backward
+    model.backward(target_vectors)
+  File "/exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd/burstccn/models/networks/burstccn_base.py", line 88, in backward
+    next_burst_rates, next_events_rates, feedback_scale = layer.backward(next_burst_rates, next_events_rates, feedback_scale)
+                                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd/burstccn/models/networks/layers/burstccn_layers_dales.py", line 203, in backward
+    assert torch.all(self.sst1 >= 0)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.

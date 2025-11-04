@@ -1,0 +1,11 @@
+defaults:
+  - base_mnist_burstccn
+  - base_burstccn_fa
+  - _self_
+
+Y:
+  optimiser:
+    type: sgd
+    lr: 0.001
+    momentum: 0.0
+    weight_decay: 0.0

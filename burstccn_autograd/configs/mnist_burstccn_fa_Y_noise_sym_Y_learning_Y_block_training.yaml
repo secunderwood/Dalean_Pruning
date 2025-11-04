@@ -1,0 +1,20 @@
+defaults:
+  - model: mnist_burstccn_fa_Y_learning
+  - dataset: mnist
+  - training: base
+  - _self_
+
+
+training:
+  triggers:
+    - _target_: burstccn.triggers.WeightNoiseTrigger
+      trigger_epoch: 0
+      weight_type: Y_weight
+      noise_std: 0.005
+#      noise_std: 0.5
+    - _target_: burstccn.triggers.BurstCCNFeedbackOnlyLearningTrigger
+      prevent_standard_feedback_update: False
+      block_pretrain_epochs: 0
+      mode: epoch_block_training
+      block_training_epochs: 1
+      forward_noise: 0.75

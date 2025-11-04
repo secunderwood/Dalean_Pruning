@@ -1,0 +1,40 @@
+# This file lives in the training/ group. Its keys become training.* in the final config.
+defaults:
+  - base  # inherit everything from training/base.yaml
+
+# ---- knobs you will override from sbatch ----
+prune_epoch: 10
+prune_proportion: 0.3
+prune_W: false
+prune_Y: true
+prune_Q: false
+
+
+triggers:
+  - _target_: burstccn.triggers.ActivityTracker
+    activity_types: [sst]         # what to record
+    end_epochs: [1]               # record at the *end* of epoch 1 (was start=1,end=1 before)
+    layer_indices: [0]            # match your previous layer_index: 0
+    unique_run_name: prune@${training.prune_epoch}_prop${training.prune_proportion}
+
+  - _target_: burstccn.triggers.PruneOnceTrigger
+    epoch: ${training.prune_epoch}
+    proportion: ${training.prune_proportion}
+    prune_W: ${training.prune_W}
+    prune_Y: ${training.prune_Y}
+    prune_Q: ${training.prune_Q}
+
+#training:
+#  triggers:
+#    - _target_: burstccn.triggers.SstPositiveNegativeTracker
+#      start_tracking_epoch: 1
+#      end_tracking_epoch: 1
+#      layer_index: 0
+
+#    - _target_: burstccn.triggers.PruneOnceTrigger
+#      epoch: ${oc.env:PRUNE_EPOCH,10}
+#      proportion: ${oc.env:PRUNE_PROP,0.3}
+#      prune_W: ${oc.env:PRUNE_W,true}
+#      prune_Y: ${oc.env:PRUNE_Y,true}
+#      prune_Q: ${oc.env:PRUNE_Q,false}
+

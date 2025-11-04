@@ -1,0 +1,58 @@
++ module purge
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 0
++ source /exafs1/well/costa/users/yoz757/burstccnvenv/bin/activate
+++ deactivate nondestructive
+++ '[' -n '' ']'
+++ '[' -n '' ']'
+++ hash -r
+++ '[' -n '' ']'
+++ unset VIRTUAL_ENV
+++ unset VIRTUAL_ENV_PROMPT
+++ '[' '!' nondestructive = nondestructive ']'
+++ VIRTUAL_ENV=/exafs1/well/costa/users/yoz757/burstccnvenv
+++ export VIRTUAL_ENV
+++ _OLD_VIRTUAL_PATH=/users/costa/yoz757/.local/bin:/users/costa/yoz757/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/usr/lpp/mmfs/bin
+++ PATH=/exafs1/well/costa/users/yoz757/burstccnvenv/bin:/users/costa/yoz757/.local/bin:/users/costa/yoz757/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin:/usr/lpp/mmfs/bin
+++ export PATH
+++ '[' -n '' ']'
+++ '[' -z '' ']'
+++ _OLD_VIRTUAL_PS1=
+++ PS1='(burstccnvenv) '
+++ export PS1
+++ VIRTUAL_ENV_PROMPT='(burstccnvenv) '
+++ export VIRTUAL_ENV_PROMPT
+++ hash -r
++ export OMP_NUM_THREADS=4
++ OMP_NUM_THREADS=4
++ export MKL_NUM_THREADS=4
++ MKL_NUM_THREADS=4
++ mkdir -p /exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd/logs
++ cd /exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd
++ export PRUNE_EPOCH=15
++ PRUNE_EPOCH=15
++ export PRUNE_PROP=0.1
++ PRUNE_PROP=0.1
++ export PRUNE_W=false
++ PRUNE_W=false
++ export PRUNE_Y=true
++ PRUNE_Y=true
++ export PRUNE_Q=false
++ PRUNE_Q=false
++ python train.py --config-name mnist_burstccn_dales_with_pruning training.prune_epoch=15 training.prune_proportion=0.1 training.prune_W=false training.prune_Y=true training.prune_Q=false dataset.standardise_inputs=false +run_name=prop_0.1
+Traceback (most recent call last):
+  File "/exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd/train.py", line 16, in <module>
+    from burstccn.models.model_factory import ModelFactory
+  File "/exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd/burstccn/models/model_factory.py", line 8, in <module>
+    from burstccn.models.networks.burstccn_networks_dales import FullyConnectedDalesBurstCCN
+  File "/exafs1/well/costa/users/yoz757/burstccn/burstccn_autograd/burstccn/models/networks/burstccn_networks_dales.py", line 439
+    layer.W_direct_weight.clamp_(min=0.0)
+    ^
+IndentationError: expected an indented block after 'for' statement on line 438

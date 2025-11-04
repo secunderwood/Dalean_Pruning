@@ -1,0 +1,33 @@
+defaults:
+  - model: simple_increasing_task_burstccn_dales
+  - dataset: simple_increasing_task
+  - training: base
+  - _self_
+
+training:
+  n_epochs: 500
+  batch_size: 1
+  save_initial_model: True
+
+#  triggers:
+##    - _target_: burstccn.triggers.InterneuronAblationTrigger
+##      ablation_epoch: 250
+##      interneuron_type: "pv"
+##      layer_index: 0
+#
+#    - _target_: burstccn.triggers.SstPositiveNegativeTracker
+#      start_tracking_epoch: 250
+#      end_tracking_epoch: 255
+#      layer_index: 0
+  triggers:
+    - _target_: burstccn.triggers.SimpleIncreasingTaskTrigger
+      increase_at_epoch: 250
+      new_target_value: 0.75
+    - _target_: burstccn.triggers.ActivityTracker
+      activity_types:
+        - sst
+        - vip
+      end_epochs:
+        - 250
+        - 255
+        - 400

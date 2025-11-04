@@ -1,0 +1,12 @@
+defaults:
+  - base
+  - _self_
+
+triggers:
+  - _target_: burstccn.triggers.ZeroWeightsTrigger
+    trigger_epoch: 2
+    layer_index: 1
+
+  - _target_: burstccn.triggers.ZeroWeightsTrigger
+    trigger_epoch: 2
+    layer_index: 2

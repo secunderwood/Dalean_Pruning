@@ -1,0 +1,9 @@
+name: "burstccn_imagenet_adam"
+program: train.py
+method: grid
+
+parameters:
+  lr:
+    values: [0.001, 0.01, 0.1]
+  weight_decay:
+    values: [0.0, 0.0001, 0.001]

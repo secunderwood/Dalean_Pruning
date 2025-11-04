@@ -1,0 +1,5 @@
+defaults:
+  - model: mnist_burstccn_dales_with_pruning
+  - dataset: mnist
+  - training: pruning
+  - _self_

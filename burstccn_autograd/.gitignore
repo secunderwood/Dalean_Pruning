@@ -1,0 +1,15 @@
+.idea
+data/*
+wandb/*
+*.pdf
+*.svg
+*.pkl
+*.npz
+__pycache__
+plotting/figures/figure_pdfs
+plotting/figures/pdf_resources
+plotting/analysis/xor_results
+continuous_burstccn/saved_models/logs/
+outputs/
+wandb/
+*.pt

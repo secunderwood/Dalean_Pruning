@@ -1,0 +1,5 @@
+defaults:
+  - model: mnist_burstccn_Y_learning_rand_rand_no_teacher
+  - dataset: mnist
+  - training: Y_learning
+  - _self_

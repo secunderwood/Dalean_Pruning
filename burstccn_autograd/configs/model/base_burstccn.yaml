@@ -1,0 +1,16 @@
+model_type: "burstccn"
+
+p_baseline: 0.5
+error_scale: 0.5
+
+#p_baseline: 0.25
+#error_scale: 1.0
+
+#p_baseline: 0.5
+#error_scale: 1.0
+
+#p_baseline: 0.25
+#error_scale: 0.5
+
+#p_baseline: 0.25
+#error_scale: 0.25
